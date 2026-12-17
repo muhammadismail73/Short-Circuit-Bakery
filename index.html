@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Short Circuit Bakery | Artisan Desserts &amp; Bakes</title>
+  <meta name="description" content="Electrifyingly fresh artisan desserts and bakes: sundaes, cookies, cakes and pastries.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="navbar">
+    <nav class="container nav-inner" aria-label="Main">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18.5 4.5 8.5 18h6l-2 9.5 11-14.500h-6.500z" fill="currentColor"/></svg><span>Short Circuit Bakery</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="pages/menu.html">Full Menu</a></li>
+        <li><a href="pages/about.html">About Us</a></li>
+        <li><a href="pages/contact.html">Contact &amp; Custom Orders</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-open-cart aria-label="Open your order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 13H5zM9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" aria-live="polite">0</span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-media"><video autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1200&q=75" aria-hidden="true"><source src="https://assets.mixkit.co/videos/41109/41109-720.mp4" type="video/mp4"><source src="https://assets.mixkit.co/videos/41109/41109-360.mp4" type="video/mp4"></video></div>
+      <div class="container">
+        <span class="eyebrow">A dessert lounge with a little extra current</span>
+        <h1>Short Circuit <em>Bakery</em></h1>
+        <p><strong>Electrifyingly Fresh Artisan Desserts &amp; Bakes.</strong><br>Small batches, real butter and Belgian chocolate, baked through the day.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="pages/menu.html">Explore Menu</a>
+          <a class="btn btn-ghost" href="pages/contact.html">Order Now</a>
+        </div>
+      </div>
+      <button class="video-toggle" type="button" aria-label="Pause video">❚❚</button>
+    </section>
+
+    <section class="section" id="signatures">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">House favourites</span><h2>Signature categories</h2><div class="trace" aria-hidden="true"></div><p>Four ways to get your sugar charged.</p></div>
+        <div class="grid grid-4">
+<article class="card reveal">
+  <div class="card-media"><span class="card-label">Sundaes</span><img src="https://images.unsplash.com/photo-1562790879-dfde82829db0?auto=format&fit=crop&w=700&q=75" data-local="images/lava-sundae.jpg" alt="Chocolate ice cream" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>High-Voltage Chocolate Lava Sundae</h3>
+    <p>Warm molten cake, dark chocolate ice cream and a popping-candy spark on top.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li><li>Egg</li></ul>
+    <div class="card-foot"><span class="price">Rs. 2,660</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="High-Voltage Chocolate Lava Sundae" data-price="2660" aria-label="Add High-Voltage Chocolate Lava Sundae to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><span class="card-label">Cookies</span><img src="https://images.unsplash.com/photo-1635841789599-2702712d3dff?auto=format&fit=crop&w=700&q=75" data-local="images/choc-chip-cookies.jpg" alt="Stack of chocolate chip cookies on a white plate" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Belgian Dark Choc-Chip Cookies</h3>
+    <p>Brown-butter dough loaded with Belgian dark chocolate and sea salt.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Gluten</li><li>Egg</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,190</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Belgian Dark Choc-Chip Cookies" data-price="1190" aria-label="Add Belgian Dark Choc-Chip Cookies to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><span class="card-label">Cakes</span><img src="https://images.unsplash.com/photo-1602351447937-745cb720612f?auto=format&fit=crop&w=700&q=75" data-local="images/truffle-cake.jpg" alt="Layered chocolate cake with ganache drips" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Belgian Chocolate Truffle Cake</h3>
+    <p>Three layers of chocolate sponge and truffle ganache. Serves 8.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 9,520</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Belgian Chocolate Truffle Cake" data-price="9520" aria-label="Add Belgian Chocolate Truffle Cake to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><span class="card-label">Pastries & Brownies</span><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=75" data-local="images/overload-brownie.jpg" alt="Chocolate pouring over a stack of brownies" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Overload Fudge Brownie</h3>
+    <p>Dense, glossy-topped brownie with a double dose of dark chocolate.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Egg</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,390</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Overload Fudge Brownie" data-price="1390" aria-label="Add Overload Fudge Brownie to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+        </div>
+        <div class="actions" style="margin-top:40px"><a class="btn btn-ghost" href="pages/menu.html">See the full menu</a></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Behind the scenes</span><h2>The baking reel</h2><div class="trace" aria-hidden="true"></div><p>A look at the chocolate, the oven and the plating counter.</p></div>
+        <div class="reel">
+<figure class="reveal"><video autoplay muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1200&q=75" aria-hidden="true"><source src="https://assets.mixkit.co/videos/41112/41112-720.mp4" type="video/mp4"><source src="https://assets.mixkit.co/videos/41112/41112-360.mp4" type="video/mp4"></video><figcaption><h3>The chocolate pour</h3><p>Warm chocolate, flowing before it meets the bake.</p></figcaption><button class="video-toggle" type="button" aria-label="Pause video">❚❚</button></figure>
+<figure class="reveal"><video autoplay muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1635841789599-2702712d3dff?auto=format&fit=crop&w=1200&q=75" aria-hidden="true"><source src="https://assets.mixkit.co/videos/22642/22642-720.mp4" type="video/mp4"><source src="https://assets.mixkit.co/videos/22642/22642-360.mp4" type="video/mp4"></video><figcaption><h3>Fresh from the oven</h3><p>Cookies with crisp edges and soft, gooey middles.</p></figcaption><button class="video-toggle" type="button" aria-label="Pause video">❚❚</button></figure>
+<figure class="reveal"><video autoplay muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1557142046-c704a3adf364?auto=format&fit=crop&w=1200&q=75" aria-hidden="true"><source src="https://assets.mixkit.co/videos/10371/10371-720.mp4" type="video/mp4"><source src="https://assets.mixkit.co/videos/10371/10371-360.mp4" type="video/mp4"></video><figcaption><h3>Sundae station</h3><p>Ice cream and chocolate syrup, plated to order.</p></figcaption><button class="video-toggle" type="button" aria-label="Pause video">❚❚</button></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><h2>Customer reviews</h2><div class="trace" aria-hidden="true"></div><p>Sample text for layout. Replace with reviews from your own customers.</p></div>
+        <div class="three">
+<blockquote class="panel review reveal"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>“The lava sundae is pure drama: warm cake, cold ice cream and a little crackle at the end.”</p><cite>muhammad · placeholder review</cite></blockquote>
+<blockquote class="panel review reveal"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>“Ordered a truffle cake for a birthday. Rich, not too sweet, and gone in ten minutes.”</p><cite>fahad cutu · placeholder review</cite></blockquote>
+<blockquote class="panel review reveal"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>“Crisp edges, soft centre. The dark choc-chip cookie is my new afternoon habit.”</p><cite>abdulrehman · placeholder review</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="visit">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Find us</span><h2>Visit the lounge</h2><div class="trace" aria-hidden="true"></div><p>Dine in, take away or pick up your cake.</p></div>
+        <div class="three">
+          <div class="panel reveal"><h3>Bakery hours</h3><span class="open-status">See hours</span><ul class="hours">
+  <li data-days="1,2,3,4"><span>Mon – Thu</span><span>8 AM – 9 PM</span></li>
+  <li data-days="5"><span>Friday</span><span>8 AM – 11 PM</span></li>
+  <li data-days="6"><span>Saturday</span><span>9 AM – 11 PM</span></li>
+  <li data-days="0"><span>Sunday</span><span>9 AM – 10 PM</span></li>
+</ul></div>
+          <div class="panel reveal"><h3>Location</h3><p>Institute of Space Technology, Islamabad<br>+92 300372354<br>shortcircuitbakery@gmail.com</p><p style="margin-top:20px"><a class="btn btn-primary btn-small" href="pages/contact.html">Plan a custom order</a></p></div>
+          <div class="reveal"><div class="map" role="img" aria-label="Map placeholder for Institute of Space Technology, Islamabad">
+  <div><div class="pin" aria-hidden="true">⚡</div><strong>Short Circuit Bakery</strong><br>Institute of Space Technology, Islamabad<br><span class="note">Institute of Space Technology, Islamabad</span></div>
+</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18.5 4.5 8.5 18h6l-2 9.5 11-14.500h-6.500z" fill="currentColor"/></svg><span>Short Circuit Bakery</span></a>
+          <p style="margin-top:14px">Electrifyingly Fresh Artisan Desserts &amp; Bakes.<br>Institute of Space Technology, Islamabad<br>+92 300372354</p>
+          <div class="socials"><a class="icon-btn" href="#" aria-label="Instagram (add your link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".8" fill="currentColor"/></svg></a><a class="icon-btn" href="#" aria-label="Facebook (add your link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 21v-8h3l.5-3.500H14V7.500c0-1 .5-1.700 2-1.700h1.700V2.800A20 20 0 0 0 15 2.600c-2.700 0-4.500 1.600-4.500 4.500v2.400h-3V13h3v8z"/></svg></a><a class="icon-btn" href="#" aria-label="TikTok (add your link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.500a4 4 0 1 1-4-4M14 3c.5 3 2.500 4.800 5.500 5"/></svg></a></div>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/menu.html">Full Menu</a></li>
+          <li><a href="pages/about.html">About Us</a></li>
+          <li><a href="pages/contact.html">Contact &amp; Custom Orders</a></li>
+          </ul>
+        </div>
+        <div><h4>Visit &amp; contact</h4><ul><li><a href="https://maps.google.com/?q=Institute+of+Space+Technology+Islamabad" target="_blank" rel="noopener">Institute of Space Technology, Islamabad</a></li><li><a href="tel:+92300372354">+92 300372354</a></li><li><a href="mailto:shortcircuitbakery@gmail.com">shortcircuitbakery@gmail.com</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Short Circuit Bakery. All rights reserved.</p>
+        <p class="made-by">Made by Ismail, Sawera, Rafay</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay"></div>
+  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="drawer-head">
+      <h3 id="cart-title">Your order</h3>
+      <button class="icon-btn" type="button" data-close-cart aria-label="Close order">✕</button>
+    </div>
+    <div class="drawer-body">
+      <p class="empty" data-cart-empty>Your order is empty. Add something sweet.</p>
+      <ul class="cart-list" data-cart-list></ul>
+      <div class="confirm" data-checkout-message role="status" hidden></div>
+    </div>
+    <form class="checkout-form" data-checkout-form hidden>
+      <h4>Delivery details</h4>
+      <label for="checkout-name">Full name</label>
+      <input id="checkout-name" name="customerName" autocomplete="name" required minlength="2" placeholder="Your name">
+      <label for="checkout-email">Email address</label>
+      <input id="checkout-email" name="customerEmail" type="email" autocomplete="email" required placeholder="you@example.com">
+      <label for="checkout-phone">Phone number</label>
+      <input id="checkout-phone" name="customerPhone" type="tel" autocomplete="tel" required pattern="[+0-9()\\s-]{7,20}" placeholder="+92 3xx xxxxxxx">
+      <label for="checkout-payment">Payment method</label>
+      <select id="checkout-payment" name="paymentMethod" required>
+        <option value="Cash on delivery">Cash on delivery</option>
+        <option value="Online bank transfer">Online payment / bank transfer</option>
+      </select>
+      <p class="note" data-payment-note>Pay cash when your order arrives.</p>
+      <button class="btn btn-primary btn-block" type="submit">Place order on WhatsApp</button>
+    </form>
+    <div class="drawer-foot">
+      <div class="total"><span>Subtotal</span><span data-cart-total>Rs. 0</span></div>
+      <button class="btn btn-primary btn-block" type="button" data-checkout disabled>Continue to checkout</button>
+      <p class="note">Orders are sent to our WhatsApp. Online transfer instructions are confirmed by the bakery; card payments are not processed on this website.</p>
+    </div>
+  </aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
