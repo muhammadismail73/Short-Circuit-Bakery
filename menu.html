@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Full Menu | Short Circuit Bakery</title>
+  <meta name="description" content="Sundaes, cookies, cakes, brownies, pastries, shakes and coffee.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="navbar">
+    <nav class="container nav-inner" aria-label="Main">
+      <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18.5 4.5 8.5 18h6l-2 9.5 11-14.500h-6.500z" fill="currentColor"/></svg><span>Short Circuit Bakery</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Full Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact &amp; Custom Orders</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-open-cart aria-label="Open your order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 13H5zM9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" aria-live="polite">0</span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff-4aee307c36a9?auto=format&fit=crop&w=1800&q=75" data-local="../images/menu-banner.jpg" alt="Freshly baked cinnamon rolls" decoding="async">
+      <div class="container"><h1>Full Menu</h1><div class="trace" aria-hidden="true"></div><p>Twenty-five bakes, scoops and sips. Pick a category and build your order.</p></div>
+    </section>
+    <div class="tabs-bar"><div class="container tabs" role="group" aria-label="Filter menu by category"><button class="tab" type="button" data-filter="all" aria-pressed="true">All</button><button class="tab" type="button" data-filter="sundaes" aria-pressed="false">Sundaes</button><button class="tab" type="button" data-filter="cookies" aria-pressed="false">Cookies</button><button class="tab" type="button" data-filter="cakes" aria-pressed="false">Cakes</button><button class="tab" type="button" data-filter="pastries" aria-pressed="false">Brownies &amp; Pastries</button><button class="tab" type="button" data-filter="drinks" aria-pressed="false">Shakes &amp; Coffee</button></div></div>
+    <div class="section menu-section">
+      <div class="container menu-layout">
+        <div>
+<section class="menu-group" data-category="sundaes"><h2>Sundaes</h2><div class="grid"><article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1562790879-dfde82829db0?auto=format&fit=crop&w=700&q=75" data-local="../images/lava-sundae.jpg" alt="Chocolate ice cream" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>High-Voltage Chocolate Lava Sundae</h3>
+    <p>Warm molten cake, dark chocolate ice cream and a popping-candy spark on top.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li><li>Egg</li></ul>
+    <div class="card-foot"><span class="price">Rs. 2,660</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="High-Voltage Chocolate Lava Sundae" data-price="2660" aria-label="Add High-Voltage Chocolate Lava Sundae to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1557142046-c704a3adf364?auto=format&fit=crop&w=700&q=75" data-local="../images/fudge-brownie-sundae.jpg" alt="Vanilla ice cream with chocolate syrup" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Hot Fudge Brownie Sundae</h3>
+    <p>Fudge brownie, vanilla bean ice cream, hot fudge and toasted pecans.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Nuts</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 2,450</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Hot Fudge Brownie Sundae" data-price="2450" aria-label="Add Hot Fudge Brownie Sundae to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1514849302-984523450cf4?auto=format&fit=crop&w=700&q=75" data-local="../images/caramel-crunch-sundae.jpg" alt="Layered parfait on a saucer" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Caramel Crunch Sundae</h3>
+    <p>Salted caramel ribbons, butter toffee crunch and whipped cream.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 2,310</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Caramel Crunch Sundae" data-price="2310" aria-label="Add Caramel Crunch Sundae to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1588195539297-f0b4efdb5472?auto=format&fit=crop&w=700&q=75" data-local="../images/cookie-dough-sundae.jpg" alt="Ice cream in a white bowl" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Cookie Dough Surge Sundae</h3>
+    <p>Egg-free cookie dough, chocolate chips and two scoops of vanilla.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Egg-free</li><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 2,380</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Cookie Dough Surge Sundae" data-price="2380" aria-label="Add Cookie Dough Surge Sundae to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=700&q=75" data-local="../images/berry-sundae.jpg" alt="Bowl of ice cream" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Berry Static Sundae</h3>
+    <p>Strawberry and vanilla scoops, berry compote and rainbow sprinkles.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Nut-free</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 2,230</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Berry Static Sundae" data-price="2230" aria-label="Add Berry Static Sundae to order">Add to Order</button>
+    </div>
+  </div>
+</article></div></section>
+<section class="menu-group" data-category="cookies"><h2>Cookies</h2><div class="grid"><article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1635841789599-2702712d3dff?auto=format&fit=crop&w=700&q=75" data-local="../images/choc-chip-cookies.jpg" alt="Stack of chocolate chip cookies on a white plate" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Belgian Dark Choc-Chip Cookies</h3>
+    <p>Brown-butter dough loaded with Belgian dark chocolate and sea salt.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Gluten</li><li>Egg</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,190</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Belgian Dark Choc-Chip Cookies" data-price="1190" aria-label="Add Belgian Dark Choc-Chip Cookies to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1622296999725-fd6600a7603c?auto=format&fit=crop&w=700&q=75" data-local="../images/red-velvet-cookies.jpg" alt="Cookies on a white surface" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Red Velvet Stuffed Cookies</h3>
+    <p>Cocoa red velvet with a soft cream cheese centre.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,330</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Red Velvet Stuffed Cookies" data-price="1330" aria-label="Add Red Velvet Stuffed Cookies to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1608070735103-35aa01048704?auto=format&fit=crop&w=700&q=75" data-local="../images/biscoff-cookie.jpg" alt="Cookie on a white ceramic plate" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Lightning Lotus Biscoff Cookie</h3>
+    <p>Spiced cookie with a molten Biscoff core.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Soy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,330</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Lightning Lotus Biscoff Cookie" data-price="1330" aria-label="Add Lightning Lotus Biscoff Cookie to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1511730609347-730e2da3da59?auto=format&fit=crop&w=700&q=75" data-local="../images/double-chocolate-cookie.jpg" alt="Chocolate biscuits close up" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Double Charge Chocolate Cookie</h3>
+    <p>Cocoa dough, milk and white chocolate chunks, extra chewy.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,260</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Double Charge Chocolate Cookie" data-price="1260" aria-label="Add Double Charge Chocolate Cookie to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1582623203765-511e04ff6948?auto=format&fit=crop&w=700&q=75" data-local="../images/peanut-butter-cookie.jpg" alt="Cookies on white paper" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Peanut Butter Spark Cookie</h3>
+    <p>Roasted peanut butter cookie with flaky salt.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Peanuts</li><li>Gluten</li><li>Egg</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,190</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Peanut Butter Spark Cookie" data-price="1190" aria-label="Add Peanut Butter Spark Cookie to order">Add to Order</button>
+    </div>
+  </div>
+</article></div></section>
+<section class="menu-group" data-category="cakes"><h2>Cakes</h2><div class="grid"><article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1602351447937-745cb720612f?auto=format&fit=crop&w=700&q=75" data-local="../images/truffle-cake.jpg" alt="Layered chocolate cake with ganache drips" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Belgian Chocolate Truffle Cake</h3>
+    <p>Three layers of chocolate sponge and truffle ganache. Serves 8.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 9,520</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Belgian Chocolate Truffle Cake" data-price="9520" aria-label="Add Belgian Chocolate Truffle Cake to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587-8573b2bf8a3a?auto=format&fit=crop&w=700&q=75" data-local="../images/biscoff-cheesecake.jpg" alt="Slice of cheesecake on a white plate" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Lotus Biscoff Cheesecake</h3>
+    <p>Baked vanilla cheesecake, biscuit base and Biscoff glaze. Serves 8.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Soy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 8,960</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Lotus Biscoff Cheesecake" data-price="8960" aria-label="Add Lotus Biscoff Cheesecake to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=700&q=75" data-local="../images/black-forest-cake.jpg" alt="Three-layer chocolate cake with cherries" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Black Forest Blackout Cake</h3>
+    <p>Dark sponge, cherries and vanilla cream. Serves 8.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Dairy</li><li>Egg</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 9,240</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Black Forest Blackout Cake" data-price="9240" aria-label="Add Black Forest Blackout Cake to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587-55c09244fd2b?auto=format&fit=crop&w=700&q=75" data-local="../images/basque-cheesecake.jpg" alt="Slice of burnt Basque cheesecake" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Burnt Basque Cheesecake</h3>
+    <p>Caramelised top, custardy middle. Serves 8.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Gluten-free</li><li>Dairy</li><li>Egg</li></ul>
+    <div class="card-foot"><span class="price">Rs. 8,400</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Burnt Basque Cheesecake" data-price="8400" aria-label="Add Burnt Basque Cheesecake to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1622621746668-59fb299bc4d7?auto=format&fit=crop&w=700&q=75" data-local="../images/strawberry-cake.jpg" alt="Strawberry cake on a white ceramic plate" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Strawberry Surge Shortcake</h3>
+    <p>Light sponge, fresh strawberries and mascarpone cream. Serves 8.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 8,120</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Strawberry Surge Shortcake" data-price="8120" aria-label="Add Strawberry Surge Shortcake to order">Add to Order</button>
+    </div>
+  </div>
+</article></div></section>
+<section class="menu-group" data-category="pastries"><h2>Brownies &amp; Pastries</h2><div class="grid"><article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=75" data-local="../images/overload-brownie.jpg" alt="Chocolate pouring over a stack of brownies" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Overload Fudge Brownie</h3>
+    <p>Dense, glossy-topped brownie with a double dose of dark chocolate.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Egg</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,390</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Overload Fudge Brownie" data-price="1390" aria-label="Add Overload Fudge Brownie to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1636743715220-d8f8dd900b87?auto=format&fit=crop&w=700&q=75" data-local="../images/brownie-box.jpg" alt="Pile of brownies on a white plate" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Classic Fudge Brownies (box of 4)</h3>
+    <p>Our original fudgy squares, boxed for sharing.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Gluten</li><li>Egg</li></ul>
+    <div class="card-foot"><span class="price">Rs. 3,920</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Classic Fudge Brownies (box of 4)" data-price="3920" aria-label="Add Classic Fudge Brownies (box of 4) to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=700&q=75" data-local="../images/croissant.jpg" alt="Croissants on a table" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Classic Croissant</h3>
+    <p>Laminated over two days with cultured butter.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,110</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Classic Croissant" data-price="1110" aria-label="Add Classic Croissant to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff-4aee307c36a9?auto=format&fit=crop&w=700&q=75" data-local="../images/cinnamon-roll.jpg" alt="Freshly baked cinnamon rolls" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Cinnamon Coil Roll</h3>
+    <p>Soft brioche spiral with cinnamon butter and vanilla glaze.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Vegetarian</li><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,260</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Cinnamon Coil Roll" data-price="1260" aria-label="Add Cinnamon Coil Roll to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1515037893149-de7f840978e2?auto=format&fit=crop&w=700&q=75" data-local="../images/walnut-blondie.jpg" alt="Baked traybake squares" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Walnut Wired Blondie</h3>
+    <p>Brown sugar blondie with toasted walnuts.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Nuts</li><li>Egg</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,330</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Walnut Wired Blondie" data-price="1330" aria-label="Add Walnut Wired Blondie to order">Add to Order</button>
+    </div>
+  </div>
+</article></div></section>
+<section class="menu-group" data-category="drinks"><h2>Shakes &amp; Coffee</h2><div class="grid"><article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=75" data-local="../images/cookie-shake.jpg" alt="Chocolate cookie frappe" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Chocolate Cookie Power Shake</h3>
+    <p>Chocolate shake blended with our cookies.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Dairy</li><li>Gluten</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,950</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Chocolate Cookie Power Shake" data-price="1950" aria-label="Add Chocolate Cookie Power Shake to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=75" data-local="../images/strawberry-shake.jpg" alt="Strawberry shake in a glass" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Strawberry Jolt Shake</h3>
+    <p>Fresh strawberries and vanilla ice cream.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Gluten-free</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,820</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Strawberry Jolt Shake" data-price="1820" aria-label="Add Strawberry Jolt Shake to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1577805947697-89e18249d767?auto=format&fit=crop&w=700&q=75" data-local="../images/caramel-shake.jpg" alt="Glass mug with cream and chocolate" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Salted Caramel Current Shake</h3>
+    <p>Thick caramel shake with a pinch of sea salt.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Gluten-free</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,950</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Salted Caramel Current Shake" data-price="1950" aria-label="Add Salted Caramel Current Shake to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93-c76e660cf38b?auto=format&fit=crop&w=700&q=75" data-local="../images/latte.jpg" alt="Coffee with latte art and croissants" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Spark Espresso Latte</h3>
+    <p>Double shot with silky steamed milk.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Gluten-free</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,330</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Spark Espresso Latte" data-price="1330" aria-label="Add Spark Espresso Latte to order">Add to Order</button>
+    </div>
+  </div>
+</article>
+<article class="card reveal">
+  <div class="card-media"><img src="https://images.unsplash.com/photo-1594488506255-a8bbfdeedbaf?auto=format&fit=crop&w=700&q=75" data-local="../images/affogato.jpg" alt="Ice cream in a clear glass cup" decoding="async" loading="lazy"></div>
+  <div class="card-body">
+    <h3>Affogato Arc</h3>
+    <p>Vanilla ice cream drowned in hot espresso.</p>
+    <ul class="tags" aria-label="Dietary and allergen tags"><li>Gluten-free</li><li>Dairy</li></ul>
+    <div class="card-foot"><span class="price">Rs. 1,540</span>
+      <button class="btn btn-primary btn-small" type="button" data-add="Affogato Arc" data-price="1540" aria-label="Add Affogato Arc to order">Add to Order</button>
+    </div>
+  </div>
+</article></div></section>
+          <p class="note">Prices are samples in US dollars. Tags are a guide only; every item is made in a kitchen that handles nuts, peanuts, dairy, eggs, soy and gluten.</p>
+        </div>
+        <aside class="summary" aria-label="Order summary">
+          <h3>Order summary</h3>
+          <p class="empty" data-cart-empty>Nothing yet. Tap “Add to Order”.</p>
+          <ul class="cart-list" data-cart-list></ul>
+          <div class="total"><span>Subtotal</span><span data-cart-total>Rs. 0</span></div>
+          <button class="btn btn-primary btn-block" type="button" data-open-cart>Review order</button>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18.5 4.5 8.5 18h6l-2 9.5 11-14.500h-6.500z" fill="currentColor"/></svg><span>Short Circuit Bakery</span></a>
+          <p style="margin-top:14px">Electrifyingly Fresh Artisan Desserts &amp; Bakes.<br>Institute of Space Technology, Islamabad<br>+92 300372354</p>
+          <div class="socials"><a class="icon-btn" href="#" aria-label="Instagram (add your link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".8" fill="currentColor"/></svg></a><a class="icon-btn" href="#" aria-label="Facebook (add your link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 21v-8h3l.5-3.500H14V7.500c0-1 .5-1.700 2-1.700h1.700V2.800A20 20 0 0 0 15 2.600c-2.700 0-4.500 1.600-4.500 4.500v2.400h-3V13h3v8z"/></svg></a><a class="icon-btn" href="#" aria-label="TikTok (add your link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.500a4 4 0 1 1-4-4M14 3c.5 3 2.500 4.800 5.500 5"/></svg></a></div>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="menu.html">Full Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact &amp; Custom Orders</a></li>
+          </ul>
+        </div>
+        <div><h4>Visit &amp; contact</h4><ul><li><a href="https://maps.google.com/?q=Institute+of+Space+Technology+Islamabad" target="_blank" rel="noopener">Institute of Space Technology, Islamabad</a></li><li><a href="tel:+92300372354">+92 300372354</a></li><li><a href="mailto:shortcircuitbakery@gmail.com">shortcircuitbakery@gmail.com</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Short Circuit Bakery. All rights reserved.</p>
+        <p class="made-by">Made by Ismail, Sawera, Rafay</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay"></div>
+  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="drawer-head">
+      <h3 id="cart-title">Your order</h3>
+      <button class="icon-btn" type="button" data-close-cart aria-label="Close order">✕</button>
+    </div>
+    <div class="drawer-body">
+      <p class="empty" data-cart-empty>Your order is empty. Add something sweet.</p>
+      <ul class="cart-list" data-cart-list></ul>
+      <div class="confirm" data-checkout-message role="status" hidden></div>
+    </div>
+    <form class="checkout-form" data-checkout-form hidden>
+      <h4>Delivery details</h4>
+      <label for="checkout-name">Full name</label>
+      <input id="checkout-name" name="customerName" autocomplete="name" required minlength="2" placeholder="Your name">
+      <label for="checkout-email">Email address</label>
+      <input id="checkout-email" name="customerEmail" type="email" autocomplete="email" required placeholder="you@example.com">
+      <label for="checkout-phone">Phone number</label>
+      <input id="checkout-phone" name="customerPhone" type="tel" autocomplete="tel" required pattern="[+0-9()\\s-]{7,20}" placeholder="+92 3xx xxxxxxx">
+      <label for="checkout-payment">Payment method</label>
+      <select id="checkout-payment" name="paymentMethod" required>
+        <option value="Cash on delivery">Cash on delivery</option>
+        <option value="Online bank transfer">Online payment / bank transfer</option>
+      </select>
+      <p class="note" data-payment-note>Pay cash when your order arrives.</p>
+      <button class="btn btn-primary btn-block" type="submit">Place order on WhatsApp</button>
+    </form>
+    <div class="drawer-foot">
+      <div class="total"><span>Subtotal</span><span data-cart-total>Rs. 0</span></div>
+      <button class="btn btn-primary btn-block" type="button" data-checkout disabled>Continue to checkout</button>
+      <p class="note">Orders are sent to our WhatsApp. Online transfer instructions are confirmed by the bakery; card payments are not processed on this website.</p>
+    </div>
+  </aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>
