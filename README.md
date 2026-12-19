@@ -23,4 +23,4 @@ for the Applications of ICT semester project.
 - Contact
 
 ## Live Website
-Coming soon.
+https://github.com/muhammadismail73/Short-Circuit-Bakery
